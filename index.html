@@ -537,7 +537,7 @@
 
     document.getElementById('btnRead').addEventListener('click', async () => {
       await stopPulseIfOn();
-      dcInput.value = "";
+      dcInput.value = "...";
       setTimeout(() => sendtext('read'), 1500);
     });
 
@@ -545,6 +545,7 @@
       await stopPulseIfOn();
       updateValue(dcInput.value);
       sendtext('write ' + dc);
+      dcInput.value = "...";
     });
 
     /* ==================== LỆNH THỦ CÔNG ==================== */
